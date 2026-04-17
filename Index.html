@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness trenérka Petra</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      background: #f5f5f5;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: black;
+      color: white;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      padding: 20px;
+      border: 1px solid #ddd;
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Zhubni a získej zpět sebevědomí</h1>
+  <p>Online tréninky pro ženy, které chtějí výsledky</p>
+  <a href="#kontakt" class="btn">Rezervovat konzultaci</a>
+</header>
+
+<section>
+  <h2>O mně</h2>
+  <p>Jmenuji se Petra a pomáhám ženám dosáhnout vysněné postavy bez stresu a extrémních diet.</p>
+</section>
+
+<section>
+  <h2>Služby</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Individuální trénink</h3>
+      <p>Trénink na míru podle tvých cílů.</p>
+    </div>
+    <div class="card">
+      <h3>Online coaching</h3>
+      <p>Podpora a plán odkudkoliv.</p>
+    </div>
+    <div class="card">
+      <h3>Jídelní plán</h3>
+      <p>Jednoduchý a udržitelný plán.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Reference</h2>
+  <p>"Díky Petře jsem zhubla 8 kg za 3 měsíce!" – Jana</p>
+</section>
+
+<section id="kontakt">
+  <h2>Kontakt</h2>
+  <p>Email: petra@email.cz</p>
+</section>
+
+<footer>
+  <p>© 2026 Petra Fitness</p>
+</footer>
+
+</body>
+</html>
